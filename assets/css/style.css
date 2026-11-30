@@ -356,6 +356,10 @@ ul { margin: 0; padding: 0; list-style: none; }
 
 .footer-bottom { border-top: 1px solid rgba(255, 255, 255, .1); }
 .footer-bottom p { padding: 18px 0; font-size: .85rem; color: rgba(255, 255, 255, .7); text-align: center; }
+.footer-bottom .footer-copy { padding-bottom: 4px; }
+.footer-bottom .footer-credit { padding-top: 0; font-size: .8rem; }
+.footer-credit a { color: rgba(255, 255, 255, .8); text-decoration: underline; text-decoration-color: rgba(255, 255, 255, .35); text-underline-offset: 3px; }
+.footer-credit a:hover { color: var(--sky); text-decoration-color: var(--sky); }
 
 /* ---------- WhatsApp flutuante ---------- */
 .wa-float {
