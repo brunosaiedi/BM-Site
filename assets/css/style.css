@@ -364,8 +364,9 @@ ul { margin: 0; padding: 0; list-style: none; }
   .footer-bottom .footer-copy { text-align: left; }
   .footer-bottom .footer-credit { text-align: right; }
 }
-.footer-credit a { color: rgba(255, 255, 255, .8); text-decoration: underline; text-decoration-color: rgba(255, 255, 255, .35); text-underline-offset: 3px; }
-.footer-credit a:hover { color: var(--sky); text-decoration-color: var(--sky); }
+/* só o nome da empresa em destaque; sublinhado apenas ao passar o mouse ou selecionar pelo teclado */
+.footer-credit a { color: var(--white); font-weight: 600; text-decoration: none; text-underline-offset: 3px; }
+.footer-credit a:hover, .footer-credit a:focus-visible { text-decoration: underline; text-decoration-color: var(--sky); }
 
 /* ---------- WhatsApp flutuante ---------- */
 .wa-float {
