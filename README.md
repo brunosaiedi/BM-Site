@@ -97,15 +97,15 @@ Domínio registrado: **bmservicosesolucoes.com.br**. O arquivo `CNAME`, o `canon
 
 ## Carrossel do Instagram (atualização manual)
 
-Logo abaixo do cabeçalho há um carrossel com 3 postagens do Instagram (`<section class="ig-feed">` no `index.html`). As postagens são atualizadas manualmente, sem ligação com a conta.
+Logo abaixo do cabeçalho há um carrossel com 4 postagens do Instagram (`<section class="ig-feed">` no `index.html`). As postagens são atualizadas manualmente, sem ligação com a conta.
 
 Para atualizar:
 
-1. Salve as imagens em `assets/img/instagram/` como `post-1.jpg` (mais recente), `post-2.jpg` e `post-3.jpg`, quadradas, com cerca de 1080×1080 px.
+1. Salve as imagens em `assets/img/instagram/` como `post-1.jpg` (mais recente) a `post-4.jpg`, no formato retrato 4:5 (1080×1350 px). Em postagens com várias imagens, use uma só, normalmente a capa.
 2. Em cada `<li class="ig-slide">`:
    - troque `data-src="…"` por `src="…"` na imagem (ou mantenha `data-src`; o script carrega automaticamente);
    - preencha o `alt` com uma descrição curta da imagem;
-   - coloque a legenda no `<p class="ig-caption">` com o título (primeira frase) sozinho na primeira linha, seguido de `<br>`, e o restante em um único parágrafo, com ponto final nas frases (legendas longas são cortadas com "…" após 5 a 6 linhas);
+   - coloque no `<p class="ig-caption">` o título (primeira frase da legenda), seguido de `<br>` e de um resumo curto da legenda, com 150 a 190 caracteres;
    - troque o `href` do botão "Ver no Instagram" pelo link da postagem (Instagram → ⋯ → Copiar link).
 3. Na primeira vez, remova o atributo `hidden` da `<section class="ig-feed" …>` para exibir o carrossel.
 
