@@ -281,6 +281,12 @@ ul { margin: 0; padding: 0; list-style: none; }
 .card-wide li, .card-dark li, .card-dark .card-text { color: rgba(255, 255, 255, .86); }
 .card-wide .card-icon, .card-dark .card-icon { background: var(--white); color: var(--navy); }
 .card-wide-head { display: flex; align-items: center; gap: 16px; }
+/* cartões em destaque azul-claro (MEI e documentação veicular) */
+.card-light { background: linear-gradient(135deg, var(--sky) 0%, #2C9BD0 100%); border-color: transparent; }
+.card-light h3, .card-light li { color: var(--white); }
+.card-light li::before { background: var(--white); }
+.card-light .card-icon { background: var(--white); color: #1F7FAE; }
+.card-light .card-note { color: rgba(255, 255, 255, .92); border-top-color: rgba(255, 255, 255, .35); }
 
 /* =========================================================
    04 · Sobre
@@ -540,3 +546,29 @@ ul { margin: 0; padding: 0; list-style: none; }
 }
 @media (min-width: 1100px) { .ig-caption { font-size: 1.12rem; } }
 @media (prefers-reduced-motion: reduce) { .ig-track { transition: none; } }
+
+/* =========================================================
+   Nossos Serviços · mosaico bento (computador)
+   ========================================================= */
+@media (min-width: 1100px) {
+  .cards { grid-template-columns: repeat(3, 1fr); gap: 22px;
+    grid-template-areas:
+      "terc terc rot"
+      "mei  fin  plan"
+      "mei  est  fro"
+      "bi   vei  vei"
+      "dev  dev  dev"; }
+  .cards > .card.card--rot  { grid-area: rot; }
+  .cards > .card.card--fin  { grid-area: fin; }
+  .cards > .card.card--plan { grid-area: plan; }
+  .cards > .card.card--est  { grid-area: est; }
+  .cards > .card.card--fro  { grid-area: fro; }
+  .cards > .card.card--terc { grid-area: terc; align-content: center; }
+  .cards > .card.card--bi   { grid-area: bi; }
+  .cards > .card.card--mei  { grid-area: mei; }
+  .cards > .card.card--vei  { grid-area: vei; }
+  .card--vei ul { grid-template-columns: 1fr 1fr; column-gap: 28px; }
+  .cards > .card.card--dev  { grid-area: dev; }
+  .card--terc h3 { font-size: 1.45rem; }
+  .card--terc .card-text { font-size: 1.1rem; max-width: 560px; }
+}
