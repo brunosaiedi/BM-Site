@@ -273,6 +273,7 @@ ul { margin: 0; padding: 0; list-style: none; }
 }
 
 .card-text { font-size: .96rem; line-height: 1.6; color: var(--muted); }
+.card-note { font-size: .84rem; line-height: 1.5; color: var(--muted); font-style: italic; border-top: 1px solid var(--line); padding-top: 12px; }
 
 /* cartões em destaque (azul-marinho): card-wide e card-dark */
 .card-wide, .card-dark { background: linear-gradient(135deg, var(--navy) 0%, var(--navy-2) 100%); border-color: transparent; }
@@ -461,10 +462,11 @@ ul { margin: 0; padding: 0; list-style: none; }
   .cards { grid-template-columns: repeat(3, 1fr); gap: 24px; }
   .card { padding: 30px 26px 28px; }
   .cards > .card:nth-last-child(2) { grid-column: auto; }
-  .card-wide { grid-column: span 2; display: grid; grid-template-columns: 300px 1fr; gap: 28px; align-items: center; padding: 30px 32px; }
+  /* com 9 cartões regulares, o cartão largo ocupa a última linha inteira */
+  .card-wide { grid-column: 1 / -1; display: grid; grid-template-columns: 300px 1fr; gap: 28px; align-items: center; padding: 30px 32px; }
   .card-wide > * { grid-column: auto; }
   .card-wide h3 { margin: 0; font-size: 1.25rem; }
-  .card-wide ul { grid-template-columns: 1fr; }
+  .card-wide ul { grid-template-columns: repeat(2, 1fr); column-gap: 32px; }
 }
 
 @media (prefers-reduced-motion: reduce) {
