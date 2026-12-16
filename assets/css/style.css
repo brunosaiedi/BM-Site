@@ -487,8 +487,8 @@ ul { margin: 0; padding: 0; list-style: none; }
 .ig-viewport { overflow: hidden; border-radius: var(--radius); background: var(--white); box-shadow: var(--shadow-md); }
 .ig-track { display: flex; transition: transform .6s var(--ease); will-change: transform; }
 .ig-slide { flex: 0 0 100%; display: grid; grid-template-columns: 1fr; }
-.ig-media { margin: 0; aspect-ratio: 1 / 1; /* quadro quadrado: corta só as faixas de topo/rodapé das artes 4:5 */ overflow: hidden; background: var(--navy); }
-.ig-media img { width: 100%; height: 100%; object-fit: cover; object-position: center; }
+.ig-media { margin: 0; aspect-ratio: 4 / 5; /* formato retrato das postagens do Instagram */ overflow: hidden; background: var(--navy); }
+.ig-media img { width: 100%; height: 100%; object-fit: cover; }
 .ig-body { padding: 20px 20px 54px; display: flex; flex-direction: column; align-items: flex-start; gap: 12px; }
 .ig-count { font-family: var(--font-head); font-size: .74rem; font-weight: 700; letter-spacing: .12em; text-transform: uppercase; color: #1F7FAE; }
 .ig-caption {
@@ -500,7 +500,7 @@ ul { margin: 0; padding: 0; list-style: none; }
 
 .ig-nav {
   position: absolute; z-index: 2; transform: translateY(-50%);
-  top: calc((100vw - 40px) / 2); /* celular: meio da foto */
+  top: calc((100vw - 40px) * .625); /* celular: meio da foto (4:5) */
   width: 42px; height: 42px; border-radius: 50%; border: 0; cursor: pointer;
   background: rgba(255, 255, 255, .92); color: var(--navy); font-size: 1.8rem; line-height: 1;
   display: grid; place-items: center; box-shadow: var(--shadow-sm);
@@ -525,18 +525,16 @@ ul { margin: 0; padding: 0; list-style: none; }
 .ig-pause[aria-pressed="true"] .ig-ico-play { display: block; }
 
 @media (min-width: 600px) {
-  .ig-nav { top: calc((100vw - 56px) / 2); }
+  .ig-nav { top: calc((100vw - 56px) * .625); }
 }
 @media (min-width: 768px) {
   .ig-feed { padding: 32px 0 36px; }
-  /* imagem quadrada de até 400 px: carrossel com cerca de 400 px de altura */
-  .ig-slide { grid-template-columns: min(400px, 45%) 1fr; align-items: stretch; }
-  .ig-media { width: 100%; height: 100%; } /* preenche a coluna; nunca invade o texto */
-  .ig-body { align-self: center; }
-  .ig-body { padding: 28px 44px 68px 44px; gap: 14px; }
+  /* imagem em 4:5 com no máximo metade da largura e 420 px (≈ 525 px de altura) */
+  .ig-slide { grid-template-columns: min(420px, 50%) 1fr; align-items: center; }
+  .ig-body { padding: 32px 44px 72px 48px; gap: 16px; }
   .ig-caption { font-size: 1rem; -webkit-line-clamp: 9; line-clamp: 9; }
   .ig-nav { top: 50%; }
-  .ig-controls { left: min(400px, 45%); justify-content: flex-start; padding-left: 44px; bottom: 18px; }
+  .ig-controls { left: min(420px, 50%); justify-content: flex-start; padding-left: 48px; bottom: 20px; }
 }
 @media (min-width: 1100px) { .ig-caption { font-size: 1.12rem; } }
 @media (prefers-reduced-motion: reduce) { .ig-track { transition: none; } }

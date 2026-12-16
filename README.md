@@ -101,7 +101,7 @@ Logo abaixo do cabeçalho há um carrossel com 4 postagens do Instagram (`<secti
 
 Para atualizar:
 
-1. Salve as imagens em `assets/img/instagram/` como `post-1.jpg` (mais recente) a `post-4.jpg`, no formato retrato 4:5 (1080×1350 px). Em postagens com várias imagens, use uma só, normalmente a capa. No site a imagem aparece recortada em quadrado (some uma faixa fina no topo e no rodapé), então mantenha o texto principal da arte longe dessas bordas.
+1. Salve as imagens em `assets/img/instagram/` como `post-1.jpg` (mais recente) a `post-4.jpg`, no formato retrato 4:5 (1080×1350 px). Em postagens com várias imagens, use uma só, normalmente a capa.
 2. Em cada `<li class="ig-slide">`:
    - troque `data-src="…"` por `src="…"` na imagem (ou mantenha `data-src`; o script carrega automaticamente);
    - preencha o `alt` com uma descrição curta da imagem;
