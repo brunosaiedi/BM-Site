@@ -554,9 +554,9 @@ ul { margin: 0; padding: 0; list-style: none; }
   .cards { grid-template-columns: repeat(3, 1fr); gap: 22px;
     grid-template-areas:
       "terc terc rot"
-      "fin  plan mei"
-      "est  fro  mei"
-      "bi   vei  vei"
+      "mei  plan fin"
+      "mei  fro  est"
+      "vei  vei  bi"
       "dev  dev  dev"; }
   .cards > .card.card--rot  { grid-area: rot; }
   .cards > .card.card--fin  { grid-area: fin; }
